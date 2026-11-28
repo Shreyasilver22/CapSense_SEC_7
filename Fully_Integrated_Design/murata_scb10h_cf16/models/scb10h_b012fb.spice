@@ -1,0 +1,11 @@
+* Murata SCB10H-B012FB bare capacitive pressure element at the 25 C reference.
+* Datasheet 82 1251 00 C, page 3. Pressure in absolute kPa.
+* Pin 1 is the stationary electrode. Pin 2 is the diaphragm electrode.
+* Nominal pressure law includes C00. Add package / wiring stray via STRAY_PF.
+* The default electrical loss values approximate an ideal element for the nominal sweep.
+.subckt scb10h_b012fb pad1 pad2 params: p_abs_kpa=100 c00_pf=0.9 c0_pf=2.24 k_kpapf=509 ratio_a=1.759 ratio_b=1.485 offset_r=0 stray_pf=0 rs_ohm=1e-3 rp_ohm=1e12
+.param cs_pf={c00_pf + offset_r*c0_pf + stray_pf + c0_pf/(1-c0_pf*p_abs_kpa/k_kpapf) + ratio_a*c0_pf/(1-c0_pf*p_abs_kpa/(ratio_b*k_kpapf))}
+RSENSOR pad2 diaphragm {rs_ohm}
+CSENSOR diaphragm pad1 {cs_pf*1p}
+RLEAK diaphragm pad1 {rp_ohm}
+.ends scb10h_b012fb

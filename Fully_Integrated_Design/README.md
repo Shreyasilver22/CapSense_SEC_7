@@ -1,5 +1,7 @@
 # Fully integrated CapSense readout
 
+**Murata sensitivity variant.** The [16-unit feedback capacitor design](murata_scb10h_cf16/) uses approximately 6.60 pF per branch and includes the runnable ngspice profiles, sensitivity plots, and endpoint checks.
+
 **Finalized schematic revision.** Open the [integrated readout with programmable IREF](final_trimmed_iref/) for the runnable SCL08 SPICE deck, circuit models and measured results.
 
 The [transistor-level ICMC revision](transistor_level_icmc/) contains the earlier editable Xschem hierarchy and the [reusable SCL08 ICMC](../ICMC/).
