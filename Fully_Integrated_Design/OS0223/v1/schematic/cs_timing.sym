@@ -1,0 +1,54 @@
+v {xschem version=3.4.4 file_version=1.2
+}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"
+}
+V {}
+S {}
+E {}
+B 4 -165 -120 165 120 {fill=false}
+T {Clock and phase generation} -165 -152 0 0 0.3 0.3 {}
+L 4 -185 -95 -165 -95 {}
+B 5 -187.5 -97.5 -182.5 -92.5 {name=CLK10K dir=inout}
+T {CLK10K} -158 -101 0 0 0.2 0.2 {}
+L 4 -185 -65 -165 -65 {}
+B 5 -187.5 -67.5 -182.5 -62.5 {name=CM_SAMPLE dir=inout}
+T {CM_SAMPLE} -158 -71 0 0 0.2 0.2 {}
+L 4 -185 -35 -165 -35 {}
+B 5 -187.5 -37.5 -182.5 -32.5 {name=CM_SAMPLEB dir=inout}
+T {CM_SAMPLEB} -158 -41 0 0 0.2 0.2 {}
+L 4 -185 -5 -165 -5 {}
+B 5 -187.5 -7.5 -182.5 -2.5 {name=D0 dir=inout}
+T {D0} -158 -11 0 0 0.2 0.2 {}
+L 4 -185 25 -165 25 {}
+B 5 -187.5 22.5 -182.5 27.5 {name=D1 dir=inout}
+T {D1} -158 19 0 0 0.2 0.2 {}
+L 4 -185 55 -165 55 {}
+B 5 -187.5 52.5 -182.5 57.5 {name=D2 dir=inout}
+T {D2} -158 49 0 0 0.2 0.2 {}
+L 4 -185 85 -165 85 {}
+B 5 -187.5 82.5 -182.5 87.5 {name=PHI1 dir=inout}
+T {PHI1} -158 79 0 0 0.2 0.2 {}
+L 4 185 -95 165 -95 {}
+B 5 182.5 -97.5 187.5 -92.5 {name=PHI1B dir=inout}
+T {PHI1B} 158 -101 0 1 0.2 0.2 {}
+L 4 185 -65 165 -65 {}
+B 5 182.5 -67.5 187.5 -62.5 {name=PHI2 dir=inout}
+T {PHI2} 158 -71 0 1 0.2 0.2 {}
+L 4 185 -35 165 -35 {}
+B 5 182.5 -37.5 187.5 -32.5 {name=PHI2B dir=inout}
+T {PHI2B} 158 -41 0 1 0.2 0.2 {}
+L 4 185 -5 165 -5 {}
+B 5 182.5 -7.5 187.5 -2.5 {name=PHIT dir=inout}
+T {PHIT} 158 -11 0 1 0.2 0.2 {}
+L 4 185 25 165 25 {}
+B 5 182.5 22.5 187.5 27.5 {name=PHITB dir=inout}
+T {PHITB} 158 19 0 1 0.2 0.2 {}
+L 4 185 55 165 55 {}
+B 5 182.5 52.5 187.5 57.5 {name=VDD dir=inout}
+T {VDD} 158 49 0 1 0.2 0.2 {}
+L 4 185 85 165 85 {}
+B 5 182.5 82.5 187.5 87.5 {name=VSS dir=inout}
+T {VSS} 158 79 0 1 0.2 0.2 {}

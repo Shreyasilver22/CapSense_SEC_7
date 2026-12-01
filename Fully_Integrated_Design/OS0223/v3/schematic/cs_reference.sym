@@ -1,0 +1,51 @@
+v {xschem version=3.4.4 file_version=1.2
+}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"
+}
+V {}
+S {}
+E {}
+B 4 -165 -120 165 120 {fill=false}
+T {Midrail reference and IREF trim} -165 -152 0 0 0.3 0.3 {}
+L 4 -185 -95 -165 -95 {}
+B 5 -187.5 -97.5 -182.5 -92.5 {name=BIAS dir=inout}
+T {BIAS} -158 -101 0 0 0.2 0.2 {}
+L 4 -185 -65 -165 -65 {}
+B 5 -187.5 -67.5 -182.5 -62.5 {name=CLK10K dir=inout}
+T {CLK10K} -158 -71 0 0 0.2 0.2 {}
+L 4 -185 -35 -165 -35 {}
+B 5 -187.5 -37.5 -182.5 -32.5 {name=TRIM0 dir=inout}
+T {TRIM0} -158 -41 0 0 0.2 0.2 {}
+L 4 -185 -5 -165 -5 {}
+B 5 -187.5 -7.5 -182.5 -2.5 {name=TRIM1 dir=inout}
+T {TRIM1} -158 -11 0 0 0.2 0.2 {}
+L 4 -185 25 -165 25 {}
+B 5 -187.5 22.5 -182.5 27.5 {name=TRIM2 dir=inout}
+T {TRIM2} -158 19 0 0 0.2 0.2 {}
+L 4 -185 55 -165 55 {}
+B 5 -187.5 52.5 -182.5 57.5 {name=TRIM3 dir=inout}
+T {TRIM3} -158 49 0 0 0.2 0.2 {}
+L 4 -185 85 -165 85 {}
+B 5 -187.5 82.5 -182.5 87.5 {name=TRIM4 dir=inout}
+T {TRIM4} -158 79 0 0 0.2 0.2 {}
+L 4 185 -95 165 -95 {}
+B 5 182.5 -97.5 187.5 -92.5 {name=TRIM5 dir=inout}
+T {TRIM5} 158 -101 0 1 0.2 0.2 {}
+L 4 185 -65 165 -65 {}
+B 5 182.5 -67.5 187.5 -62.5 {name=TRIM6 dir=inout}
+T {TRIM6} 158 -71 0 1 0.2 0.2 {}
+L 4 185 -35 165 -35 {}
+B 5 182.5 -37.5 187.5 -32.5 {name=TRIM7 dir=inout}
+T {TRIM7} 158 -41 0 1 0.2 0.2 {}
+L 4 185 -5 165 -5 {}
+B 5 182.5 -7.5 187.5 -2.5 {name=VDD dir=inout}
+T {VDD} 158 -11 0 1 0.2 0.2 {}
+L 4 185 25 165 25 {}
+B 5 182.5 22.5 187.5 27.5 {name=VREF dir=out}
+T {VREF} 158 19 0 1 0.2 0.2 {}
+L 4 185 55 165 55 {}
+B 5 182.5 52.5 187.5 57.5 {name=VSS dir=inout}
+T {VSS} 158 49 0 1 0.2 0.2 {}

@@ -1,5 +1,7 @@
 # Fully integrated CapSense readout
 
+**Semester handoff.** The [OS0223 v1, v2, and v3](OS0223/) integrated schematics expose the two OTA outputs directly. The ADC block will contain acquisition and track-and-hold.
+
 **Murata sensitivity variant.** The [16-unit feedback capacitor design](murata_scb10h_cf16/) uses approximately 6.60 pF per branch and includes the runnable ngspice profiles, sensitivity plots, and endpoint checks.
 
 **Finalized schematic revision.** Open the [integrated readout with programmable IREF](final_trimmed_iref/) for the runnable SCL08 SPICE deck, circuit models and measured results.
@@ -8,7 +10,7 @@ The [transistor-level ICMC revision](transistor_level_icmc/) contains the earlie
 
 ## Earlier behavioral-controller reference
 
-This is the selected SCL 0.8 µm switched-capacitor readout. It uses transmission gates, the low-power fully differential telescopic OTA with NMOS MOSFET resistors and output CMFB, and PMOS input common-mode correction targeting 2.5 V. The testbench includes the track-and-hold and an illustrative external ADC input load.
+This earlier SCL 0.8 µm switched-capacitor bench illustrates the original readout and acquisition path. It uses transmission gates, the low-power fully differential telescopic OTA with NMOS MOSFET resistors and output CMFB, and PMOS input common-mode correction targeting 2.5 V. The testbench includes the track-and-hold and an illustrative external ADC input load.
 
 - A single 10 kHz master clock supplies the timing circuit. The nominal track-close tap is 87 µs and external acquisition starts at 88.1 µs.
 - The SC core uses 10 pF series capacitors, 60 PMOS feedback units and 40 PMOS correction units per branch. The input correction senses from 84 to 86 µs and applies the update on the next cycle.

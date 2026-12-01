@@ -1,0 +1,7 @@
+if {![info exists env(SCL_XSCHEM)]} {
+    error "Set SCL_XSCHEM to the SCL CP8D PDK's libs.tech/xschem directory."
+}
+set XSCHEM_LIBRARY_PATH [pwd]
+append XSCHEM_LIBRARY_PATH :$env(SCL_XSCHEM)/scl_pcell
+append XSCHEM_LIBRARY_PATH :$XSCHEM_SHAREDIR/xschem_library/devices
+set netlist_type spice

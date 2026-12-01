@@ -1,0 +1,3 @@
+Original OS0223 handoff reference
+OS0223_CapSense_29112026_v1.cdl
+SHA-256 311828eefc1293ac652b68d1902eec2ab2bfaae3097bda9685fada5f479162bc

@@ -1,0 +1,29 @@
+die_pad,package_pin,side,frame_name,cell,signal,function,x_um,y_um
+1,12,bottom,PAD1,ASPAD00,OUTN,Direct OTA output N,414.8,129.3
+2,13,bottom,PAD2,SPAD00,NC,not connected,764.8,129.3
+3,14,bottom,PAD3,ASPAD00,SENSN,reference 10 pF (to GND),1114.8,129.3
+4,15,bottom,PAD4,SPAD00,TRIM7,IREF trim bit,1464.8,129.3
+5,16,bottom,PAD5,ASPAD00,SENSP,Murata sensor (other plate to GND),1814.8,129.3
+6,17,bottom,PAD6,SPAD00,TRIM4,IREF trim bit,2164.8,129.3
+7,18,bottom,PAD7,ASPAD00,OUTP,Direct OTA output P,2514.8,129.3
+8,19,right,PAD8,SPAD00,TRIM5,IREF trim bit,2870.7,414.8
+9,20,right,PAD9,ASPAD00,NC,not connected,2870.7,764.8
+10,21,right,PVSS01,PVSS01,VSS,supply,2870.7,1112.9
+11,22,right,PAD10,SPAD00,TRIM3,IREF trim bit,2870.7,1464.8
+12,23,right,PVDD01,PVDD01,VDD,supply,2870.7,1838.3
+13,24,right,PAD11,ASPAD00,NC,not connected,2870.7,2242.0
+14,25,right,PAD12,SPAD00,TRIM1,IREF trim bit,2870.7,2592.0
+15,26,top,PAD13,ASPAD00,NC,not connected,2514.8,2870.7
+16,27,top,PAD14,SPAD00,TRIM0,IREF trim bit,2164.8,2870.7
+17,28,top,PAD15,ASPAD00,VREF,2.5 V reference monitor,1814.8,2870.7
+18,1,top,PAD16,SPAD00,TRIM2,IREF trim bit,1464.8,2870.7
+19,2,top,PAD17,ASPAD00,NC,not connected,1114.8,2870.7
+20,3,top,PAD18,SPAD00,NC,Spare pad,764.8,2870.7
+21,4,top,PAD19,ASPAD00,NC,not connected,414.8,2870.7
+22,5,left,PAD20,SPAD00,TRIM6,IREF trim bit,129.3,2592.0
+23,6,left,PAD21,ASPAD00,NC,not connected,129.3,2242.0
+24,7,left,PVSS01,PVSS01,VSS,supply,129.3,1838.3
+25,8,left,PAD22,SPAD00,CLK_1MHZ,1 MHz master clock in,129.3,1464.8
+26,9,left,PVDD01,PVDD01,VDD,supply,129.3,1112.9
+27,10,left,PAD23,ASPAD00,SAMPLE_VALID,Digital timing marker at count 80,129.3,764.8
+28,11,left,PAD24,SPAD00,RST_N,active-low reset in,129.3,414.8
