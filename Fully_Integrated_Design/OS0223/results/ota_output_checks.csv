@@ -1,0 +1,5 @@
+version,pressure_kPa,frames,clock,ota_diff_mV,ota_input_cm_V,ota_output_cm_V,frame_spread_mV,reset_max_V,transfer_min_V
+v1,30,20,v1 analog phase generator,-885.694375,2.502289,2.524002,0.368100,1.17565e-09,5
+v1,95,20,v1 analog phase generator,65.797005,2.501529,2.499322,0.044240,1.16947e-09,5
+v1,105,20,v1 analog phase generator,225.395075,2.501483,2.500837,0.063000,1.16885e-09,5
+v1,120,20,v1 analog phase generator,543.332200,2.501374,2.508721,0.252600,1.16941e-09,5

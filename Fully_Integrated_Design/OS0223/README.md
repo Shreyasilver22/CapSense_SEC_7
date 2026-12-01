@@ -35,7 +35,11 @@ export SCL08_STDCELLS=/path/to/authorized/scl-stdcells.cdl
 python3 run_ngspice.py --pressure 95 105
 ~~~
 
-Set SCL08_STDCELLS to a SPICE-compatible file defining the standard cells referenced by phase_macro.cdl. V1 alone can run with --version v1 and the MOS/resistor models. The bench operates at the core terminals with fixed output loads.
+Set SCL08_STDCELLS to a SPICE-compatible file defining the standard cells referenced by phase_macro.cdl. V1 alone can run with --version v1 and the MOS/resistor models. The bench operates at the core terminals with fixed output loads. The standard-cell transients can take several minutes per pressure point. Use --klu with a compatible ngspice build, or --frames 6 for a shorter startup check.
+
+## Verification
+
+Xschem batch netlisting and SPICE connectivity comparison passed for all three versions. The [v1 nominal transient results](results/ota_output_checks.csv) were measured directly at the OTA outputs with SCL models. Near 100 kPa, the voltage slope was 15.96 mV/kPa over 95–105 kPa in this schematic bench. The v2 and v3 full transient runs reached the local time limit. Their direct-output pressure response remains unverified.
 
 ## Physical handoff
 
